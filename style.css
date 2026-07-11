@@ -3,13 +3,15 @@
     padding: 0;
     box-sizing: border-box;
 }
+body{
+    font-family: 'Poppins', sans-serif;
+}
 header{
     background-color: #ffffff;
     width: 100%;
     height: 100px;
     display: flex;
     align-items: center;
-    border: 1px solid black;
 
 }
 .header_container{
@@ -18,7 +20,6 @@ header{
     align-items: center;
     width: 90%;
     margin: 0 auto;
-    border: 1px solid black;
 }
 .nav ul{
     display: flex;
@@ -38,7 +39,8 @@ header{
     color: #ffffff;
     background-color: #2746f8;
 }
-.register_btn a{
+
+.header_register_btn a{
     text-decoration: none;
     color: #ffffff;
     font-size: 18px;
@@ -46,8 +48,9 @@ header{
     background-color: #2746f8;
     border-radius: 5px;
     transition: all 0.3s ease;
+
 }
-.register_btn a:hover{
+.header_register_btn a:hover{
     color: #2746f8;
     background-color: #cad2ff;
 }
@@ -74,10 +77,9 @@ header{
 }
 .text_conteiner{
     width: 90%;
-    margin: auto;
-    
     text-align: center;
     color: #ffffff;
+    margin-bottom: 80px;
     
 
 }
@@ -106,5 +108,314 @@ header{
     
 }
 .speakers_conteiner{
-    height: 100vh;
+    width: 100%;
+}
+.speakers_conteiner_main{
+    width: 90%;
+    margin: 0 auto;
+
+}
+.speaker_heading h1{
+    font-size: 40px;
+    text-align: center;
+    padding: 40px 0;
+
+}
+.speaker_cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.speaker_card_list{
+    border: 1px solid #dddddd;
+    border-radius: 15px;
+    overflow: hidden;
+    
+}
+.speaker_card_list img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+    
+}
+.speaker_details{
+    padding: 20px;
+}
+.short_dec{
+    font-size: 12px;
+    color: #3e4af8;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+.speaker_details h2{
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #222222;
+}
+.short_title{
+    font-size: 14px;
+    color: #444444;
+}
+
+.payments_card_conteiner{
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.payments_cards_main{
+    width: 90%;
+    margin: 0 auto;
+}
+
+.payments_card_heading{
+    text-align: center;
+    padding: 40px 0;
+}
+.payments_card_heading h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+.payments_card_heading p{
+    font-size: 15px;
+    color: #444444;
+}
+.pricing_cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+.price_card{
+    width: 350px;
+    border: 1px solid #dddddd;
+    padding: 30px 30px;
+    border-radius: 10px;
+
+
+
+}
+.price_short_title{
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-weight: 600
+}
+.amount{
+    font-size: 30px;
+    color: #222222;
+    padding:10px 0px;
+}
+.price_short_dec{
+    font-size:12px;
+    color: #666666;
+    margin-bottom: 5px;
+    
+}
+.price_card hr{
+    color: #eeeeee;
+    margin: 10px 0px;
+}
+
+.price_card_features ul li{
+    color: #666666;
+    padding: 5px 0px;
+    font-size: 14px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.price_card_features ul li i{
+    color: #3e4af8;
+    font-size: 5px;
+}
+.price_card_btn{
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+}
+.price_card_btn a{
+    text-decoration: none;
+    color: #2746f8;
+    font-size: 18px;
+    padding: 10px 15px;
+    background-color: #ffffff;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    width: 100%;
+    display: inline-block;
+    border: 1px solid #2746f8;
+    transition: all 0.3s ease;
+
+
+}
+.price_card_btn a:hover{
+    color: #ffffff;
+    background-color: #2746f8;
+}
+.price_card_active{
+    background-color: #010938;
+    color: #ffffff;
+    border: 1px solid #2746f8;
+}
+.price_card_btn_active a{
+    color: #ffffff;
+    background-color: #2746f8 !important; 
+}
+.price_card_btn_active a:hover{
+    background-color: #ffffff !important;
+    color: #2746f8 !important;
+}
+.price_card_active .price_short_title,
+.price_card_active .amount,
+.price_card_active .price_short_dec,
+.price_card_active .price_card_features ul li{
+    color: #ffffff !important;
+}
+
+/* Blog */
+.blog_conteiner{
+    width: 100%;
+    padding: 60px 0;
+    background: #f8faff;
+}
+
+.blog_main{
+    width: 90%;
+    margin: 0 auto;
+}
+
+.blog_heading{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.blog_heading h2{
+    font-size: 36px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.blog_heading p{
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.blog_cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.blog_card{
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+}
+
+.blog_image{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 14px;
+}
+
+.blog_tag{
+    display: inline-block;
+    background: #e0e7ff;
+    color: #2746f8;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 12px;
+}
+
+.blog_card h3{
+    font-size: 20px;
+    color: #111827;
+    margin-bottom: 10px;
+}
+
+.blog_card p{
+    color: #6b7280;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.blog_card a{
+    text-decoration: none;
+    color: #2746f8;
+    font-weight: 600;
+}
+
+/* Footer Section */
+.footer_conteiner{
+    width: 100%;
+    background-color: #010938;
+    color: #ffffff;
+    padding: 40px 0px 0px;
+    
+}
+
+
+.main_footer_section{
+    width: 90%;
+    margin: 0 auto;
+    
+    
+}
+.footer_main_conteinar{
+    display: flex;
+    justify-content: space-between;
+}
+.footer_links ul li{
+    padding: 5px 0px;
+
+
+}
+.footer_address p{
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 10px;
+    line-height: 1.5;
+
+}
+.footer_links h3,
+.footer_address h3{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.footer_links a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 5px;
+    margin-bottom: 5px;
+
+}
+.socail_icon a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 5px;
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+.footer_copyright{
+    margin-top: 20px;
+    border-top: 1px solid #444444;
+    text-align: center;
+    padding: 20px 0px;
+    font-size: 14px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+.socail_icon a:hover{
+    color: #3e4af8;
 }
